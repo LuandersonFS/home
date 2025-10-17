@@ -192,3 +192,4 @@
 #
 #------------------------------( my config )------------------------------#
 #eval "$(dircolors -b /etc/DIR_COLORS)"
+echo ok
